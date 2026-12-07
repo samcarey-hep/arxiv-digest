@@ -4,7 +4,7 @@
  "dry_run": false,
  "models": {
   "rank": "keywords",
-  "summary": "none"
+  "summary": "gemini-3.8-flash"
  },
  "usage": {
   "rank": {
@@ -12,14 +12,14 @@
    "output": 0
   },
   "summary": {
-   "input": 0,
-   "output": 0
+   "input": 9080,
+   "output": 1473
   }
  },
  "counts": {
   "total": 107,
   "relevant": 5,
-  "detailed": 0
+  "detailed": 1
  },
  "papers": [
   {
@@ -48,7 +48,19 @@
    "score": 10.0,
    "topic": "favorite author",
    "reason": "(keyword-ranked) [favorite author: Vishvas Pandey]",
-   "summary": {},
+   "summary": {
+    "tldr": "Interfacing NuWro with the INCL cascade and ABLA de-excitation models reveals significant light nuclear cluster emission in CCQE neutrino-argon scattering, carrying substantial energy and challenging standard interaction modeling at DUNE and SBND.",
+    "novel_idea": "The authors extend the interface of NuWro with the INCL intranuclear cascade and ABLA de-excitation models to argon targets in DUNE ND and SBND flux regimes, introducing a new implementation for handling short-range correlated ($np$) nucleon pairs at the primary vertex. This allows the first event-by-event assessment of dynamical cluster coalescence ($d, t, ^3\\text{He}, \\alpha$) alongside remnant de-excitation against standard neutrino generator FSI in argon.",
+    "method": "The authors simulate $10^6$ $\\nu_\\mu$ CCQE events on argon using NuWro v25.11.1 with a hole spectral function ($\\,\\sim\\!17.5\\%$ SRC pairs). Outgoing nucleons from mean-field or SRC vertices are matched into INCL based on momentum, evolved through its time-like cascade with dynamical phase-space coalescence, and de-excited via ABLA++. Results are directly compared event-by-event to native NuWro space-like FSI.",
+    "key_results": [
+     "Light nuclear clusters ($d, t, ^3\\text{He}, \\alpha$) are produced in significant numbers, carrying $\\ge 2\\%$ of the neutrino energy in $>18\\%$ of DUNE CCQE events ($>10\\%$ of energy in $>4\\%$ of events) and nearly $23\\%$ of SBND events.",
+     "Cascade coalescence yields an energetic high-momentum deuteron tail distinguishable as track-like signatures in LArTPCs, whereas $\\alpha$ particles and tritons are dominated by low-momentum nuclear de-excitation.",
+     "INCL+ABLA dramatically suppresses 'transparent' single-proton final states compared to native NuWro FSI, redistributing leading proton energy into lower-momentum protons, neutrons, and clusters with an added de-excitation peak below $100\\text{ MeV}/c$."
+    ],
+    "why_it_matters": "Directly impacts core interests in neutrino-argon interaction modeling, NuWro FSI, and oscillation systematics for DUNE and SBN. Standard neutrino generators omit dynamical cluster coalescence and realistic remnant de-excitation, leading to potential mismodeling of missing hadronic energy and particle identification in LArTPCs.",
+    "caveats": "The study is restricted to CCQE topology and does not include 2p2h (MEC) or resonance production. Furthermore, patching NuWro spectral-function kinematics into the semi-classical INCL potential involves an ad-hoc momentum-matching prescription, which struggles with nucleons well above the Fermi sea in SRC pairs.",
+    "read_priority": "must-read"
+   },
    "summary_source": "fulltext-html"
   },
   {
